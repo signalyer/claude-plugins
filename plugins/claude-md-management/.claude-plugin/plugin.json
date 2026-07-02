@@ -1,0 +1,14 @@
+{
+  "name": "claude-md-management",
+  "version": "0.1.0",
+  "description": "Audit, maintain, and keep CLAUDE.md files current across Signal Layer repos.",
+  "author": {
+    "name": "Signal Layer",
+    "email": "team@signallayer.ai"
+  },
+  "license": "UNLICENSED",
+  "components": {
+    "commands": ["commands/"],
+    "skills": ["skills/"]
+  }
+}

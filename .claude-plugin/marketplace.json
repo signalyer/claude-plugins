@@ -1,0 +1,16 @@
+{
+  "name": "claude-plugins",
+  "owner": {
+    "name": "Signal Layer",
+    "email": "team@signallayer.ai"
+  },
+  "description": "Signal Layer's internal Claude Code plugin marketplace.",
+  "plugins": [
+    {
+      "name": "claude-md-management",
+      "source": "./plugins/claude-md-management",
+      "description": "Tools to audit, maintain, and keep CLAUDE.md files current across Signal Layer repos.",
+      "category": "development"
+    }
+  ]
+}
